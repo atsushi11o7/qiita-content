@@ -5,10 +5,10 @@ tags:
   - Python
   - VSCode
   - SSH
-  - Tips
+  - tips
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-11-29T19:09:34+09:00'
+id: 21a4ab39d9d132fb7ac9
 organization_url_name: null
 slide: false
 ignorePublish: false

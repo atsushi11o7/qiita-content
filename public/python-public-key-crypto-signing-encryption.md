@@ -5,10 +5,10 @@ tags:
   - 暗号
   - 公開鍵暗号
   - cryptography
-  - セキュリティ
+  - Security
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-06T19:41:43+09:00'
+id: 58be67f96e552a7c2d40
 organization_url_name: null
 slide: false
 ignorePublish: false

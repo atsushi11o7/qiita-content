@@ -7,8 +7,8 @@ tags:
   - 公開鍵暗号
   - cryptography
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-20T16:50:09+09:00'
+id: 0e517816158dcb2a107b
 organization_url_name: null
 slide: false
 ignorePublish: false

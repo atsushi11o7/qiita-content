@@ -3,12 +3,12 @@ title: プロジェクトの作成と開発環境の構築を自動化する Age
 tags:
   - ClaudeCode
   - AgentSkills
-  - DevContainer
+  - devcontainer
   - Python
   - Docker
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-27T23:58:27+09:00'
+id: 365b2fdeafe18f90c6b2
 organization_url_name: null
 slide: false
 ignorePublish: false
